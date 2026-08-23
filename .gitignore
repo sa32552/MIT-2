@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Variables d'environnement — NE JAMAIS COMMITTER
+.env
+*.env
+
+# Base de données locale
+*.db
+*.sqlite3
+
+# Hardhat / Node
+contracts/node_modules/
+contracts/artifacts/
+contracts/cache/
+contracts/typechain-types/
+
+# Alembic — ne pas versionner les fichiers de cache
+alembic/__pycache__/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
